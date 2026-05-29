@@ -1,3 +1,18 @@
+# Repository Deprecation Notice
+
+> **This repository is no longer actively maintained.**
+
+Please use the latest supported repository located at:
+
+https://github.com/logicmonitor/terraform-provider-logicmonitor
+
+All future updates, examples, bug fixes, and enhancements will be made in the new repository.
+
+This repository is being retained temporarily to support existing users during the migration period. We strongly recommend migrating to the latest repository as soon as possible.
+
+If you have any questions or encounter issues during migration, please contact the LogicMonitor support team.
+
+
 # Automatically Writing a Terraform Provider for LogicMonitor
 
 <img src="LM_logo.png" width="600">
